@@ -43,5 +43,5 @@ I developed robust computational models and high-performance simulation workflow
 <ul style="font-size:17px; line-height:1.8;">
   <li>✨ Artificial Intelligence & Machine Learning</li>
   <li>✨ Automation Systems Researcher</li>
-  <li>✨ Data Scientist</li>
+  <li>✨ML for Chemistry</li>
 </ul>
