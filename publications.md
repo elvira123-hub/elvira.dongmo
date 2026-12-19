@@ -31,15 +31,19 @@ You can also find my articles on my **[Google Scholar profile](https://scholar.g
 **Discovery:** Designed and implemented advanced numerical methods and scientific computing workflows by integrating finite-difference algorithms, high-performance simulations, state-of-the-art quantum chemistry calculations, and high-throughput computational screening. This work contributes to the development of clean-energy technologies, particularly nuclear fusion systems that rely on helium-3.
 
 <!--<p align="center"> <img src="{{ site.baseurl }}/image/chem_sci_graphical_abstract3.jpg" width="200"> </p>-->
-<p align="center"> <img src="{{ site.baseurl }}/image/helium_separation.png" width="300"> </p>
-<p align="center"> <img src="{{ site.baseurl }}/image/confining.jpg" width="300"> </p>
+<p align="center"> <img src="{{ site.baseurl }}/image/helium_separation.png" width="500"> </p>
 
 ### [Assessing the Limits of He Isotope Separation Under Confinement in Nanoporous Materials](https://chemrxiv.org/doi/full/10.26434/chemrxiv.15010286/v2)
 
 **E. G. Dongmo**, F. Moncada, S. Das, T. Riemer-Wulf, T. Heine  
 *ChemRxiv preprints*, **2026**
 In this study, we demonstrate that it is theoretically possible to design a chemical affinity quantum sieving material with 100% isotope selectivity, operating between 20 K (0.3 - 30 bar) and 77 K (2-6 kbar). We therefore provide a rational design strategy for materials with unprecedentedly large He isotope separation factors at elevated temperatures.
-<p align="center"> <img src="{{ site.baseurl }}/image/confinement.png" width="400"> </p>
+<!--<p align="center"> <img src="{{ site.baseurl }}/image/confinement.png" width="400"> </p>
+<p align="center"> <img src="{{ site.baseurl }}/image/confining.jpg" width="300"> </p>-->
+<p align="center">
+  <img src="{{ site.baseurl }}/image/confinement.png" width="300">
+  <img src="{{ site.baseurl }}/image/confining.jpg" width="300">
+</p>
 
 
 ### [Direct evidence for ligand-enhanced activity of Cu(I) sites](https://pubs.rsc.org/en/content/articlelanding/2024/sc/d4sc04582c)
